@@ -1,0 +1,22 @@
+========================================
+   MemGuard Mid-Term Diagnostic Report  
+========================================
+
+--- Memory Lifecycle by Function ---
+Function: _IO_file_doallocate
+    -> Allocated: 1024 bytes
+    -> Freed:     0 bytes
+    -> Net Leaked: 1024 bytes
+
+Function: main
+    -> Allocated: 448 bytes
+    -> Freed:     256 bytes
+    -> Net Leaked: 192 bytes
+
+--- Active Leak Details ---
+[LEAK] 1024 bytes at 0x5ee7690622a0 (Origin: _IO_file_doallocate)
+[LEAK] 128 bytes at 0x5ee7690626b0 (Origin: main)
+[LEAK] 64 bytes at 0x5ee769062850 (Origin: main)
+----------------------------------------
+Total Un-freed Memory: 1216 bytes
+========================================
